@@ -1,42 +1,96 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071a2f,45:075985,100:38bdf8&height=220&section=header&text=KMWhale&fontSize=64&fontColor=e0f2fe&fontAlignY=38&desc=c%C3%B3digo%20em%20%C3%A1guas%20profundas&descAlignY=61&descSize=18&animation=fadeIn" alt="Banner azul de KMWhale, código em águas profundas" />
+<img src="./assets/orca-banner.svg" width="100%" alt="KMWhale — automações, dados e aplicações digitais, em um banner azul com uma orca" />
 
-# 🐋 Opa, sou KMWhale!
+<a href="https://kmwhale.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-0B2545?style=for-the-badge&logo=githubpages&logoColor=7DD3FC" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/kmwhale/"><img src="https://img.shields.io/badge/LINKEDIN-075985?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://lattes.cnpq.br/4303578626874784"><img src="https://img.shields.io/badge/CURR%C3%8DCULO_LATTES-0369A1?style=for-the-badge&logo=academia&logoColor=white" alt="Currículo Lattes" /></a>
 
-### Explorando ideias, escrevendo código e seguindo a correnteza.
-
-[![GitHub](https://img.shields.io/badge/GitHub-KMWhale-0b2545?style=for-the-badge&logo=github&logoColor=e0f2fe)](https://github.com/KMWhale)
-[![Orcas](https://img.shields.io/badge/Team-Orcas-075985?style=for-the-badge)](https://github.com/KMWhale)
-
-</div>
-
-## 🌊 Sobre mim
-
-Gosto de transformar curiosidade em projetos e aprender construindo. Estou me aprofundando em águas mais densas, descobrindo novos horizontes e quero ser conhecido pelas minhas automações e aplicações em tecnologia. Por aqui, o código encontra o azul do oceano — e as orcas sempre levam vantagem. 🖤💙
-
-```js
-const meuMundo = ["código", "oceano", "orcas"];
-console.log(meuMundo.join(" + "));
-```
-
-## 🧭 Por aqui você encontra
-
-- Projetos e experimentos de programação
-- Ideias em construção e aprendizados pelo caminho
-- Um pouco de inspiração vinda do oceano
-
-## 📊 Meu canto no GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KMWhale&show_icons=true&hide_border=true&bg_color=071a2f&title_color=7dd3fc&text_color=dbeafe&icon_color=38bdf8&ring_color=38bdf8" alt="Estatísticas do GitHub de KMWhale" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KMWhale&layout=compact&hide_border=true&bg_color=071a2f&title_color=7dd3fc&text_color=dbeafe" alt="Linguagens mais usadas nos repositórios públicos de KMWhale" />
+### Automações, dados e aplicações — com uma orca no horizonte. 🐋💙
 
 </div>
 
+## Olá, eu sou KMWhale
+
+Sou estudante de **Ciências de Dados na UEPB** e freelancer em soluções digitais. Gosto de transformar problemas repetitivos em automações, organizar dados e construir aplicações úteis para pessoas e negócios.
+
+Estou me aprofundando em águas mais densas e descobrindo novos horizontes. Quero ser conhecido pelas automações e aplicações que desenvolvo em tecnologia.
+
+<img src="./assets/ocean-divider.svg" width="100%" alt="" />
+
+## O que eu construo
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Automações</h3>
+      <p>Fluxos que reduzem trabalho manual e deixam tarefas recorrentes mais simples.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Dados</h3>
+      <p>Limpeza, organização e análise de dados, planilhas e dashboards.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Aplicações web</h3>
+      <p>Sites, portfólios e ferramentas interativas com atenção ao uso em diferentes telas.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🖥️ Suporte técnico</h3>
+      <p>Instalação de sistemas, manutenção e otimização de computadores.</p>
+    </td>
+  </tr>
+</table>
+
+## Aplicações no ar
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎨 Chicletinho</h3>
+      <p>Portfólio de arte digital com tema claro e escuro e navegação adaptável.</p>
+      <a href="https://kmwhale.github.io/chicletinho/">Abrir aplicação ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📋 Tierlist Dredd</h3>
+      <p>Ferramenta interativa para montar tierlists e organizar itens por categoria.</p>
+      <a href="https://kmwhale.github.io/TierlistDredd/">Abrir aplicação ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎰 Roleta do Polímata</h3>
+      <p>Roleta digital para sorteios e decisões aleatórias, com interface responsiva.</p>
+      <a href="https://kmwhale.github.io/Roleta-do-pol-mita/">Abrir aplicação ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👁️ KLR.Viewer</h3>
+      <p>Visualizador para GIFs, imagens, vídeos e áudios. Feito para uso em computador.</p>
+      <a href="https://kmwhale.github.io/KLR.Viewer/">Abrir aplicação ↗</a>
+    </td>
+  </tr>
+</table>
+
+## Ferramentas no meu oceano
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0B2545?style=for-the-badge&logo=python&logoColor=7DD3FC" alt="Python" />
+  <img src="https://img.shields.io/badge/Power%20BI-075985?style=for-the-badge&logo=powerbi&logoColor=FDE047" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-0369A1?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/HTML5-0B2545?style=for-the-badge&logo=html5&logoColor=F97316" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-075985?style=for-the-badge&logo=css3&logoColor=7DD3FC" alt="CSS3" />
+</p>
+
+## Formação & aprendizado contínuo
+
+- **Ciências de Dados** — Universidade Estadual da Paraíba (UEPB), graduação em andamento.
+- Estudos complementares em **governança de dados, inteligência artificial e Excel**.
+
 <div align="center">
 
-### Feito com curiosidade e uma queda por orcas. 🐋💙
+### Curiosidade para explorar. Código para construir. Orcas para inspirar. 🐋
+
+<a href="https://kmwhale.github.io/Portfolio/">Conheça meu portfólio</a> · <a href="https://github.com/KMWhale">Veja meus repositórios</a>
 
 </div>
